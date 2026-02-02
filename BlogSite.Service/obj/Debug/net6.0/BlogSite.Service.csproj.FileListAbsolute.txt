@@ -1,0 +1,15 @@
+C:\Users\karl ja Kaarel\source\repos\BlogSite\BlogSite.Service\bin\Debug\net6.0\BlogSite.Service.deps.json
+C:\Users\karl ja Kaarel\source\repos\BlogSite\BlogSite.Service\bin\Debug\net6.0\BlogSite.Service.dll
+C:\Users\karl ja Kaarel\source\repos\BlogSite\BlogSite.Service\bin\Debug\net6.0\BlogSite.Service.pdb
+C:\Users\karl ja Kaarel\source\repos\BlogSite\BlogSite.Service\obj\Debug\net6.0\BlogSite.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karl ja Kaarel\source\repos\BlogSite\BlogSite.Service\obj\Debug\net6.0\BlogSite.Service.AssemblyInfoInputs.cache
+C:\Users\karl ja Kaarel\source\repos\BlogSite\BlogSite.Service\obj\Debug\net6.0\BlogSite.Service.AssemblyInfo.cs
+C:\Users\karl ja Kaarel\source\repos\BlogSite\BlogSite.Service\obj\Debug\net6.0\BlogSite.Service.csproj.CoreCompileInputs.cache
+C:\Users\karl ja Kaarel\source\repos\BlogSite\BlogSite.Service\obj\Debug\net6.0\BlogSite.Service.dll
+C:\Users\karl ja Kaarel\source\repos\BlogSite\BlogSite.Service\obj\Debug\net6.0\refint\BlogSite.Service.dll
+C:\Users\karl ja Kaarel\source\repos\BlogSite\BlogSite.Service\obj\Debug\net6.0\BlogSite.Service.pdb
+C:\Users\karl ja Kaarel\source\repos\BlogSite\BlogSite.Service\obj\Debug\net6.0\ref\BlogSite.Service.dll
+C:\Users\karl ja Kaarel\source\repos\BlogSite\BlogSite.Service\bin\Debug\net6.0\BlogSite.Data.dll
+C:\Users\karl ja Kaarel\source\repos\BlogSite\BlogSite.Service\bin\Debug\net6.0\BlogSite.Data.pdb
+C:\Users\karl ja Kaarel\source\repos\BlogSite\BlogSite.Service\obj\Debug\net6.0\BlogSite.Service.csproj.AssemblyReference.cache
+C:\Users\karl ja Kaarel\source\repos\BlogSite\BlogSite.Service\obj\Debug\net6.0\BlogSite.6155EBA5.Up2Date
